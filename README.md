@@ -1,0 +1,2 @@
+# kops-setup
+kopscluster setup
